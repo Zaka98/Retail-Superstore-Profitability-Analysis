@@ -1,4 +1,4 @@
-# 📊 Retail Superstore Sales & Profitability Analysis
+# Retail Superstore Sales & Profitability Analysis
 
 ## Business Objective
 To analyze retail transaction data and identify key profit drivers, loss-making segments, and regional pricing inefficiencies to provide actionable business recommendations.
